@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.movielog.app.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home"/>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.movielog.app.ui.favorites.FavoritesFragment"
+        android:label="@string/nav_favorites"
+        tools:layout="@layout/fragment_favorites">
+        <action
+            android:id="@+id/action_favorites_to_listDetail"
+            app:destination="@id/listDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.movielog.app.ui.search.SearchFragment"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_search"/>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.movielog.app.ui.profile.ProfileFragment"
+        android:label="Profile">
+        <action
+            android:id="@+id/action_profile_to_recommendations"
+            app:destination="@id/recommendationsFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/recommendationsFragment"
+        android:name="com.movielog.app.ui.recommendations.RecommendationsFragment"
+        android:label="@string/nav_recommendations"/>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.movielog.app.ui.detail.DetailFragment"
+        android:label="Movie Detail">
+        <argument
+            android:name="movieId"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/listDetailFragment"
+        android:name="com.movielog.app.ui.listdetail.ListDetailFragment"
+        android:label="List Details"
+        tools:layout="@layout/fragment_list_detail">
+        <argument
+            android:name="listId"
+            app:argType="integer" />
+        <argument
+            android:name="listName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_listDetail_to_movieDetail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/browseCategoryFragment"
+        android:name="com.movielog.app.ui.browse.BrowseCategoryFragment"
+        android:label="Browse">
+        <argument
+            android:name="category"
+            app:argType="string"
+            android:defaultValue="Action"/>
+    </fragment>
+
+</navigation>

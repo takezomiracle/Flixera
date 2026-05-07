@@ -1,0 +1,124 @@
+<resources>
+    <string name="app_name">Flixera</string>
+
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_favorites">Kütüphane</string>
+    <string name="nav_recommendations">Sana Özel</string>
+
+    <string name="popular_movies">Popüler Filmler</string>
+    <string name="see_all">Tümünü Gör</string>
+
+    <string name="search_hint">Film, oyuncu, tür ara...</string>
+    <string name="search_results">Arama Sonuçları</string>
+    <string name="no_results">Sonuç bulunamadı</string>
+
+    <string name="add_favorite">Favorilere Ekle</string>
+    <string name="remove_favorite">Favorilerden Çıkar</string>
+    <string name="movie_summary">Özet</string>
+    <string name="cast">Oyuncular</string>
+    <string name="trailer">Fragmanı İzle</string>
+    <string name="imdb_rating">IMDB Puanı</string>
+    <string name="genre">Tür</string>
+    <string name="director">Yönetmen</string>
+    <string name="year">Yıl</string>
+
+    <string name="no_favorites">Henüz favori eklenmedi</string>
+    <string name="favorites_title">Favorilerim</string>
+
+    <string name="recommendations_title">Sana Özel Öneriler</string>
+    <string name="no_recommendations">Yapay zeka önerileri almak için favorilere film ekleyin!</string>
+    <string name="ai_loading_msg">Yapay zeka sizin için en iyi filmleri araştırıyor…</string>
+
+    <string name="loading">Yükleniyor...</string>
+    <string name="error_message">Bir şeyler ters gitti</string>
+    <string name="retry">Tekrar Dene</string>
+    <string name="cancel">İptal</string>
+    <string name="settings">Ayarlar</string>
+    <string name="dark_mode">Karanlık Mod</string>
+    <string name="language">Dil</string>
+    <string name="admin_panel">Admin Paneli</string>
+    <string name="sign_out">Çıkış Yap</string>
+    <string name="get_ai_recommendations">Yapay Zeka Önerileri Al</string>
+    <string name="my_favorites">Favorilerim</string>
+    <string name="start_adding_movies">Sevdiğin filmleri eklemeye başla!</string>
+    <string name="top_genre">En İyi Tür</string>
+    <string name="favorites">Favoriler</string>
+
+    <string name="registered_users">Kayıtlı Kullanıcılar</string>
+    <string name="delete_user">Sil</string>
+    <string name="delete_confirm_title">Kullanıcı Sil</string>
+    <string name="delete_confirm_message">Bu kullanıcıyı silmek istediğinize emin misiniz?</string>
+
+    <string name="login">Giriş Yap</string>
+    <string name="forgot_password">Şifremi Unuttum?</string>
+    <string name="reset_password_title">Şifre Sıfırla</string>
+    <string name="reset_password_message">Kayıtlı e-posta adresinizi girin.</string>
+    <string name="new_password_title">Yeni Şifre</string>
+
+    <string name="sort">Sırala</string>
+    <string name="sort_default">Varsayılan (Son Eklenen)</string>
+    <string name="sort_az">Başlık A → Z</string>
+    <string name="sort_za">Başlık Z → A</string>
+
+    <string name="welcome">Hoş Geldin, %1$s 👋</string>
+    <string name="category_all">Tümü</string>
+    <string name="category_tv_shows">Diziler</string>
+    <string name="category_movies">Filmler</string>
+    <string name="category_cartoon">Çizgi Filmler</string>
+    <string name="categories">Kategoriler</string>
+    <string name="top_picks">Sizin İçin Seçilenler</string>
+    <string name="popular_shows">Popüler Diziler</string>
+    <string name="genre_action">Aksiyon</string>
+    <string name="genre_adventure">Macera</string>
+    <string name="genre_comedy">Komedi</string>
+    <string name="genre_drama">Dram</string>
+    <string name="genre_horror">Korku</string>
+    <string name="genre_scifi">Bilim Kurgu</string>
+    <string name="genre_romance">Romantik</string>
+
+    <string name="welcome_back">Tekrar Hoş Geldiniz</string>
+    <string name="email_hint">E-posta</string>
+    <string name="password_hint">Şifre</string>
+    <string name="continue_with_google">GOOGLE İLE DEVAM ET</string>
+    <string name="no_account_signup">Hesabın yok mu? Kayıt ol</string>
+
+    <string name="msg_register_success">Kayıt başarılı!</string>
+
+    <string name="err_fill_fields">Lütfen tüm alanları doldurun</string>
+    <string name="err_weak_password">Şifre en az 8 karakter, bir rakam, büyük harf ve özel karakter içermelidir.</string>
+    <string name="err_google_email">Google e-postası alınamadı</string>
+    <string name="err_email_registered_password">Bu e-posta zaten kayıtlı. Lütfen şifrenizle giriş yapın.</string>
+    <string name="err_google_failed">Google Girişi başarısız oldu: </string>
+
+    <string name="err_invalid_login">Geçersiz e-posta veya şifre</string>
+    <string name="err_no_account">Bu e-posta ile kayıtlı hesap bulunamadı.</string>
+    <string name="msg_password_updated">Şifreniz güncellendi! Artık giriş yapabilirsiniz.</string>
+    <string name="action_continue">Devam Et</string>
+    <string name="action_save">Kaydet</string>
+    <string name="new_password_hint">Yeni şifre</string>
+
+    <string name="create_account">Hesabınızı oluşturun</string>
+    <string name="username_hint">Kullanıcı Adı</string>
+    <string name="sign_up_btn">Kayıt Ol</string>
+    <string name="or_divider">  VEYA  </string>
+    <string name="already_have_account_login">Zaten hesabınız var mı? Giriş yap</string>
+
+    <string name="add_to_list">Listeye Ekle</string>
+    <string name="create_new_list">Yeni Liste Oluştur</string>
+    <string name="enter_list_name">Liste adını girin</string>
+    <string name="msg_added_to_list">Listeye eklendi!</string>
+    <string name="my_lists_title">Oynatma Listelerim</string>
+
+    <string name="empty_list_message">Bu liste boş. Biraz film ekleyin!</string>
+
+    <string name="msg_added_favorite">Favorilere eklendi</string>
+    <string name="msg_removed_favorite">Favorilerden çıkarıldı</string>
+
+    <string name="delete_list_title">Oynatma Listesini Sil</string>
+    <string name="delete_list_message">Bu listeyi silmek istediğinize emin misiniz:</string>
+    <string name="action_delete">Sil</string>
+
+    <string name="splash_tagline">Sinemanız, Her An Yanınızda.</string>
+    <string name="btn_get_started">HEMEN BAŞLA</string>
+</resources>
